@@ -1,0 +1,1 @@
+kubeadm join 10.0.0.146:6443 --token bn9t2i.9v41eh0ut5hfoggt --discovery-token-ca-cert-hash sha256:ce1b8ea26908ca12942e830d0e221b807befd3762edd6a9abca634580ebc6c71 

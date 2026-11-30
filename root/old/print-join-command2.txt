@@ -1,0 +1,1 @@
+kubeadm join 10.0.0.74:6443 --token 1vjche.ot2ohof9u3s6pegi --discovery-token-ca-cert-hash sha256:eb4120dc3fba34ce8ee9d0ec44844305aee9ee95891509ce59ae025633db7b37 

@@ -1,0 +1,1 @@
+kubeadm join 10.0.0.173:6443 --token hk3obx.mhbg1rrw8lvrbz9t --discovery-token-ca-cert-hash sha256:59be7d3b389d23b164eba355332f76bdb845bc5d11b08aba4ee88eb42bb2abfa 
